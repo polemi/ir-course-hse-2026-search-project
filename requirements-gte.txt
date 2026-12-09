@@ -1,0 +1,4 @@
+transformers==5.18.0
+tokenizers==0.23.1
+huggingface-hub==2.6.0
+safetensors==0.8.0

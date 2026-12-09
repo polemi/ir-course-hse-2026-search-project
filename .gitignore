@@ -1,0 +1,10 @@
+.cache/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+/data/
+/models/
+*.safetensors
+*.npz
+*.tsv
